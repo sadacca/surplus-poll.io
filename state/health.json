@@ -2,7 +2,7 @@
   "sites": {
     "govdeals": {
       "alerted": true,
-      "consecutive_failures": 117
+      "consecutive_failures": 118
     }
   }
 }
